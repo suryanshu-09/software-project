@@ -1,0 +1,2 @@
+# Dependencies for running benchmarks
+setuptools>=65.5.0
